@@ -12,7 +12,6 @@ if gum confirm --affirmative "$(omarchy-i18n common.yes)" --negative "$(omarchy-
   # Mirrors the list in omarchy-remove-preinstalls; both track omarchy-base.packages
   if ! omarchy-pkg-add \
     aether \
-    cliamp \
     libreoffice-fresh \
     pinta \
     obsidian \
@@ -20,10 +19,7 @@ if gum confirm --affirmative "$(omarchy-i18n common.yes)" --negative "$(omarchy-
     monologue \
     omacalc \
     omawrite \
-    hype \
-    signed \
-    fantasi \
-    flowtunes; then
+    signed; then
     echo -e "\nPreinstalls are still marked as removed. Fix the errors above and try again."
     exit 1
   fi

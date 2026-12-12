@@ -14,8 +14,6 @@ bluez-tools
 bluez-utils
 bolt
 brightnessctl
-btop
-cliamp
 cmake
 crun
 cups
@@ -32,7 +30,6 @@ exfatprogs
 expac
 eza
 fakeroot
-fantasi
 fastfetch
 fcitx5
 fcitx5-chewing
@@ -45,14 +42,12 @@ fcitx5-table-extra
 fd
 ffmpeg
 ffmpegthumbnailer
-flowtunes
 folio
 fontconfig
 foot
 fzf
 ghostscript
 git
-gliff
 gnome-keyring
 gnome-themes-extra
 google-chrome
@@ -63,8 +58,6 @@ gum
 gvfs-mtp
 gvfs-nfs
 gvfs-smb
-herdr
-hype
 hyprland
 hyprland-guiutils
 hyprland-preview-share-picker
@@ -91,6 +84,7 @@ man-db
 maplemono-nf-cn-basic
 mariadb-libs
 mise-bin
+mission-center
 monologue
 gnome-disk-utility
 nodejs
@@ -98,14 +92,12 @@ noto-fonts
 noto-fonts-cjk-vf
 noto-fonts-emoji
 nss-mdns
-nvim
 obsidian
 omacalc
 omacut
 omaview
 omawrite
 omarchy-boot-secure
-omarchy-nvim
 omarchy-hyprland-titlebars
 # Local model recipes and their engine.
 omarchy-local-ai
@@ -165,7 +157,6 @@ tesseract
 tesseract-data-eng
 tldr
 tree-sitter-cli
-tmux
 tobi-try
 ttf-jetbrains-mono-nerd-basic
 tzupdate

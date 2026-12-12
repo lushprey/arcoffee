@@ -34,7 +34,11 @@ chromium)
   set_fallback_default_browser chromium.desktop
   omarchy-pkg-drop chromium
   rm -f ~/.config/chromium-flags.conf
-  sudo rm -f /etc/chromium/policies/managed/color.json /etc/chromium/policies/managed/omarchy.json /etc/chromium/policies/recommended/omarchy.json
+  if omarchy-omarchy-pkg-missing helium-browser-bin; then
+    sudo rm -f /etc/chromium/policies/managed/color.json \
+               /etc/chromium/policies/managed/omarchy.json \
+               /etc/chromium/policies/recommended/omarchy.json
+  fi
   ;;
 edge)
   echo "Removing Edge..."
@@ -63,10 +67,26 @@ brave-origin)
     sudo rm -rf /etc/brave
   fi
   ;;
+helium)
+  echo "Removing helium..."
+  set_fallback_default_browser helium.desktop
+  omarchy-pkg-drop helium-browser-bin
+  rm -f ~/.config/helium-browser-flags.conf
+  if omarchy-omarchy-pkg-missing chromium; then
+    sudo rm -f /etc/chromium/policies/managed/color.json \
+               /etc/chromium/policies/managed/omarchy.json \
+               /etc/chromium/policies/recommended/omarchy.json
+  fi
+  ;;
 firefox)
   echo "Removing Firefox..."
   set_fallback_default_browser firefox.desktop
   omarchy-pkg-drop firefox
+  ;;
+librewolf)
+  echo "Removing Librewolf..."
+  set_fallback_default_browser librewolf.desktop
+  omarchy-pkg-drop librewolf
   ;;
 zen)
   echo "Removing Zen..."
