@@ -13,7 +13,12 @@ jobs:
           ref: merge
           fetch-depth: 0
 
-      - name: Merge upstream repo into merge branch
+      - name: Configure Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Merge upstream repo into merge
         run: |
           git remote add upstream https://github.com/omacom/omarchy.git
           git fetch upstream
