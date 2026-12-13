@@ -1,0 +1,21 @@
+name: Merge Upstream
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: merge
+          fetch-depth: 0
+
+      - name: Merge upstream repo into merge branch
+        run: |
+          git remote add upstream https://github.com/omacom/omarchy.git
+          git fetch upstream
+          git merge upstream -m "Merge upstream into branch merge"
+          git push origin merge
