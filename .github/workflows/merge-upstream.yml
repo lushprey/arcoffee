@@ -1,8 +1,12 @@
 name: Merge Upstream
+
 on:
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   merge:
@@ -12,13 +16,14 @@ jobs:
         with:
           ref: merge
           fetch-depth: 0
+          persist-credentials: true
 
       - name: Configure Git identity
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Merge upstream repo into merge
+      - name: Merge upstream
         run: |
           git remote add upstream https://github.com/omacom/omarchy.git
           git fetch upstream
