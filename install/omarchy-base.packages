@@ -25,7 +25,6 @@ docker
 docker-buildx
 docker-compose
 dosfstools
-dotnet-runtime
 exfatprogs
 expac
 eza
@@ -118,7 +117,6 @@ pacman-contrib
 pamixer
 papers
 pi-coding-agent
-pinta
 plain
 playwright-cli
 plocate
